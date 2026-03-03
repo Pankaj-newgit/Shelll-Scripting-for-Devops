@@ -1,0 +1,5 @@
+# this is the log file
+ 
+
+It will contain all  the log of same nature or different nature.
+
